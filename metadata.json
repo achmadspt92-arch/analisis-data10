@@ -1,0 +1,6 @@
+{
+  "name": "Statistika Visual — Media Pembelajaran PID",
+  "description": "Media pembelajaran statistika interaktif untuk Papan Interaktif Digital (PID) mencakup Pendahuluan, Uraian Materi, Lab Data Interaktif, Latihan Soal, Studi Kasus HOTS, dan Refleksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
